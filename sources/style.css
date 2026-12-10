@@ -1,0 +1,124 @@
+/* ---------------- EXTRAS ---------------- */
+
+.face_image {
+    background-image: url("https://rubbedubb.github.io/gutenberg/img/swish_qr_code.png");
+    display: flex;
+    text-wrap: wrap;
+    font-size: xx-large;
+    position: fixed;
+    opacity: .05;
+    color: wheat;
+}
+
+.face_image .in {
+    margin-bottom: 100rem;
+}
+
+/* Overlay is copied code from the web, I have edited it after, however it is not "my-code". */
+.overlay {
+    opacity: .05;
+    position: fixed; /* Sit on top of the page content */
+    width: 100%; /* Full width (cover the whole page) */
+    height: 100%; /* Full height (cover the whole page) */
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.5); /* Black background with opacity */
+    z-index: 2; /* Specify a stack order in case you're using a different order for other elements */
+    cursor: pointer; /* Add a pointer on hover */
+}
+
+/* ----------------- MAIN ----------------- */
+
+:root {
+    --bg_color: beige;
+    --bg_color2: rgb(223, 223, 197);
+    --border_color: black;
+    --main_font: "Cherry Cream Soda", system-ui;
+    --secondary_font: "Slackey", sans-serif;
+}
+
+
+body {
+    background-color: var(--bg_color);
+    font-family: var(--main_font);
+}
+
+main {
+    flex-grow: 999;
+    flex-basis: 0;
+    min-width: 50%;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: var(--bg_color2);
+    border: 2px solid var(--border_color);
+}
+
+footer {
+    padding: 20px;
+    background-color: var(--bg_color2);
+    border: 2px solid var(--border_color);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 5px 25px;
+    font-size: 30px;
+}
+
+header a {
+    color: rgb(63, 63, 51);
+    text-decoration: none;
+}
+header a:hover {
+    color: rgb(102, 102, 87)
+}
+
+.active_page {
+    border: 1px solid rgb(63, 63, 51);
+}
+
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.kontakt_page, .sidebar {
+    padding: 6px;
+    flex-grow: 1;
+    flex-basis: 250px;
+    font-family: var(--secondary_font);
+}
+
+.sidebar {
+    background-color: var(--bg_color2);
+    border-left: 2px solid var(--border_color);
+    border-right: 2px solid var(--border_color);
+    color: magenta;
+}
+
+.sidebar_title {
+    text-decoration: underline;
+}
+
+
+.profile_pic {
+    margin: 10px;
+    border-radius: 100%;
+}
+
+.website_images {
+    width: 300px;
+}
+
+.header_images {
+    height: 100px;
+}
